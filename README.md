@@ -8,7 +8,8 @@ One Long Shadow Toward Camera: a reusable image-generation prompt that works
 for many subjects. Swap `[subject]` for a person, animal, object or building;
 the eye-level framing, warm dawn light from the left and shallow focus still
 hold, and the prompt forces exactly one concrete visual detail, named on the
-second line: one long shadow toward camera.
+second line: one long shadow toward camera. The shadow is the one detail
+every subject casts the same way, so the prompt survives any swap.
 
 ## Run it
 
